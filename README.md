@@ -6,6 +6,7 @@ Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_med
 
 ## Contents
 
+- [What is free and what is paid for CCDV-F](#what-is-free-and-what-is-paid-for-ccdv-f)
 - [Exam at a glance](#exam-at-a-glance)
 - [Exam domains](#exam-domains)
 - [Syllabus checklist](#syllabus-checklist)
@@ -20,6 +21,15 @@ Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_med
 - [How to study for CCDV-F](#how-to-study-for-ccdv-f)
 - [Sample questions](sample-questions.md)
 - [Free resources](#free-resources)
+
+## What is free and what is paid for CCDV-F
+
+- **In this repo:** 20 original [sample questions](sample-questions.md), with every option explained.
+- **On SaveMyCert, no account:** [25 sample questions](https://www.savemycert.com/practice/claude-certified-developer-foundations/sample-questions/?utm_source=github&utm_medium=readme&utm_campaign=ccdv-f-study-guide) with every option explained, plus 2 more practice questions a day.
+- **Free account:** every lesson, 5 practice questions a day and one 10-question timed mock.
+- **Pro, $29 once:** unlimited practice and full-length mocks. You pay once for this exam. It is not a subscription.
+
+These questions follow the CCDV-F [exam guide, version 1.1](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf), in effect since December 7, 2026. None are copied from the real exam.
 
 ## Exam at a glance
 
